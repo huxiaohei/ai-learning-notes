@@ -40,17 +40,19 @@
 - 每个课程目录和模块目录都有 `README.md` 作为首页
 - 图片放在对应模块的 `images/` 目录下，用相对路径引用
 
-## GitBook 相关
+## 网站发布
 
-在线地址：<https://huxiaohei.gitbook.io/ai-learning-notes/>
+在线地址：<https://book.huxiaohei.online>，部署细节见 [site/deploy/README.md](https://github.com/huxiaohei/ai-learning-notes/blob/main/site/deploy/README.md)。
 
-- 整个仓库是 GitBook 上的一个空间。根目录的 `SUMMARY.md` 决定左侧目录，每门课是其中一个 `## 分组`。**没有写进 `SUMMARY.md` 的文件不会显示**。
-- 同一个文件在 `SUMMARY.md` 里只能出现一次。
-- GitBook 页面的网址由 `SUMMARY.md` 里的分组标题和页面标题生成。改标题会让网址变化，已经发出去的链接会失效，所以标题定下后尽量不要改。
-- 笔记之间互相引用用相对路径；链接到 `CONVENTIONS.md`、`templates/` 这类不在 `SUMMARY.md` 里的文件，要用 GitHub 的完整网址，否则在 GitBook 上会失效。
-- 不要在 GitBook 网页上直接改 `README.md`，统一在仓库里改，否则容易产生同步冲突。
-- `gitbook-docs.yaml` 一般不需要改。里面空间的 `key` 不要改，改了 GitBook 会把它当成一个新空间。
-- 站点用的是 GitBook 免费的 Basic 套餐，不支持分组（section），所以不要在 `gitbook-docs.yaml` 里加 `section`。
+- 推送到 `main` 后约 2 分钟，服务器自动拉取并重新构建。构建失败时网站保持上一个版本，原因记录在服务器的 `~/logs/update.log`。
+- 导航按目录自动生成，**不需要手动维护目录文件**：
+  - 每个 `courses/<课程>/` 是顶部的一个栏目，栏目名取课程 `README.md` 的一级标题
+  - 课程内依次是：课程首页、术语表（`glossary.md`）、各模块
+  - 模块名取模块 `README.md` 的一级标题（"模块一导读：xxx"会显示成"模块一：xxx"）
+  - 笔记按文件名排序，标题取文件的一级标题，所以每个文件都要有且只有一个 `# 一级标题`
+- 网页地址由目录名和文件名决定，例如 `courses/deeplearning-ai-agentic-ai/module-1/01-what-is-agentic-ai.md` 对应 `/courses/deeplearning-ai-agentic-ai/module-1/01-what-is-agentic-ai/`。文件发布后尽量不要改名，否则已经分享出去的链接会失效。
+- 笔记之间互相引用用相对路径；链接到 `CONVENTIONS.md`、`templates/`、`site/` 这类不发布的文件，要用 GitHub 的完整网址。
+- 推送前可以在本地预览，命令见部署说明。
 
 ## 中文写作
 

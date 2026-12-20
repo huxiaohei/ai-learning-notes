@@ -4,3 +4,7 @@
 *.swp
 node_modules/
 _book/
+
+# 网站构建产物
+site/.build/
+__pycache__/
