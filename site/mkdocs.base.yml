@@ -1,0 +1,64 @@
+# 站点的固定配置。nav 和 docs_dir 由 build.py 根据目录结构自动生成，不要在这里手写。
+site_name: AI 学习笔记
+site_url: https://book.huxiaohei.online/
+site_description: AI 课程中文学习笔记与学习资料，面向有后端开发经验的工程师
+repo_url: https://github.com/huxiaohei/ai-learning-notes
+repo_name: huxiaohei/ai-learning-notes
+edit_uri: edit/main/
+copyright: 课程内容版权归原作者和发布方所有，本站为个人学习笔记
+
+theme:
+  name: material
+  language: zh
+  # 不从 Google Fonts 加载字体，国内访问更快
+  font: false
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.tabs          # 顶部标签页：每门课一个
+    - navigation.tabs.sticky
+    - navigation.indexes       # 模块的 README 作为模块分组的首页
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: zh
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+
+extra:
+  generator: false

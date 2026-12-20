@@ -1,0 +1,6 @@
+# 锁定在 MkDocs 1.x：MkDocs 2.0 会移除插件系统，Material 主题不兼容
+mkdocs==1.6.1
+mkdocs-material==9.7.7
+pymdown-extensions==12.3
+jieba==0.42.1
+PyYAML==6.0.3
