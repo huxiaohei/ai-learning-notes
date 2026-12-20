@@ -1,0 +1,18 @@
+# /etc/systemd/system/book-site.service
+# 以 book 用户提供 ~/www 里的静态文件。
+# 只监听 docker0 网桥地址，外网访不到；由 Caddy 反向代理并负责 HTTPS。
+[Unit]
+Description=AI learning notes static site (book.huxiaohei.online)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+User=book
+Group=book
+WorkingDirectory=/home/book
+ExecStart=/usr/bin/python3 -m http.server 8081 --bind 172.17.0.1 --directory /home/book/www
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

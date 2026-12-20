@@ -1,0 +1,8 @@
+# 追加到 /home/quant/QuantitativeTrading/deploy/Caddyfile 末尾。
+# 80/443 端口由 QuantitativeTrading 项目的 Caddy 容器占用，所以笔记网站也通过它对外提供，
+# Caddy 会为这个域名自动申请和续期 HTTPS 证书。
+# 172.17.0.1 是宿主机 docker0 网桥地址，book-site.service 监听在这里。
+book.huxiaohei.online {
+	encode zstd gzip
+	reverse_proxy 172.17.0.1:8081
+}
