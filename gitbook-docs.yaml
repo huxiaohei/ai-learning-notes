@@ -1,0 +1,20 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: AI 学习笔记
+  structure:
+    # 课程笔记：一门课一个空间。新增课程时在 children 下追加一项。
+    # 每个空间的 key 定下后不要再改，改了 GitBook 会当成新空间。
+    - type: section
+      key: courses
+      title: 课程笔记
+      path: courses
+      default: true
+      children:
+        - type: space
+          key: deeplearning-ai-agentic-ai
+          title: Agentic AI（DeepLearning.AI）
+          path: agentic-ai
+          default: true
+          content:
+            directory: ./courses/deeplearning-ai-agentic-ai
+            language: zh

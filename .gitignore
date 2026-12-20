@@ -1,0 +1,6 @@
+.DS_Store
+.vscode/
+.idea/
+*.swp
+node_modules/
+_book/
