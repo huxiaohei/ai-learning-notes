@@ -4,7 +4,7 @@
 
 本笔记是这门课的中文重写版，面向有后端开发经验的工程师，**不看原课程视频也能读懂**。
 
-📖 在线阅读：[GitBook](https://huxiaohei.gitbook.io/ai-learning-notes/agentic-ai-deeplearning.ai/deeplearning-ai-agentic-ai)　｜　💻 源文件：[GitHub](https://github.com/huxiaohei/ai-learning-notes/tree/main/courses/deeplearning-ai-agentic-ai)
+📖 在线阅读：[book.huxiaohei.online](https://book.huxiaohei.online/courses/deeplearning-ai-agentic-ai/)　｜　💻 源文件：[GitHub](https://github.com/huxiaohei/ai-learning-notes/tree/main/courses/deeplearning-ai-agentic-ai)
 
 ## 课程信息
 
