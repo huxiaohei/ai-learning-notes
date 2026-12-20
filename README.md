@@ -1,8 +1,10 @@
 # AI 学习笔记
 
-📖 **在线阅读：<https://book.huxiaohei.online>**　｜　💻 **源码：<https://github.com/huxiaohei/ai-learning-notes>**
+📖 **在线阅读：<https://book.huxiaohei.online>**
 
-这是我学习 AI 应用开发时整理的课程笔记和学习资料，全部用中文写成，面向有后端开发经验、刚开始做 AI 应用的工程师。每篇笔记都按"脱离原课程也能读懂"的标准来写。
+💻 **源码：<https://github.com/huxiaohei/ai-learning-notes>**
+
+这是我学习 AI 应用开发时整理的课程笔记和学习资料，全部用中文写成，面向有编程基础、想入门 AI 应用开发的计算机从业者。每篇笔记都按"脱离原课程也能读懂"的标准来写。
 
 推荐在网站上阅读：顶部每门课一个栏目，有左侧目录、全文搜索和深色模式。网站由本仓库自动构建，推送到 `main` 分支后约 2 分钟内更新。
 
@@ -17,6 +19,7 @@
 ```
 ai-learning-notes/
 ├── README.md                 # 本文件：仓库首页，也是网站首页
+├── LICENSE                   # MIT 协议
 ├── CONVENTIONS.md            # 写作约定：新增笔记前先读（只在 GitHub 上可见）
 ├── courses/                  # 课程笔记，一门课一个目录 = 网站上的一个栏目
 │   └── deeplearning-ai-agentic-ai/
@@ -46,5 +49,7 @@ ai-learning-notes/
 网站导航是按目录自动生成的，不需要维护目录文件：栏目名取课程 `README.md` 的一级标题，模块名取模块 `README.md` 的一级标题，笔记按文件名的编号排序。
 
 ## 版权说明
+
+本仓库中笔记作者原创的内容（文字、示例代码、网站构建脚本）以 [MIT 协议](https://github.com/huxiaohei/ai-learning-notes/blob/main/LICENSE) 开源。
 
 课程内容的版权属于各课程的原作者和发布方。本仓库是个人学习总结，用自己的话重新组织和补充，不包含课程视频、字幕原文或练习代码。每门课的首页都注明了原课程地址。

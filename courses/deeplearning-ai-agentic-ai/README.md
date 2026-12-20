@@ -2,9 +2,11 @@
 
 这门课讲的是：怎样把大语言模型（LLM）组织成能分多步完成任务的系统，也就是 agentic 工作流，以及怎样有章法地把这类系统做好。
 
-本笔记是这门课的中文重写版，面向有后端开发经验的工程师，**不看原课程视频也能读懂**。
+本笔记是这门课的中文重写版，面向有编程基础的计算机从业者，**不看原课程视频也能读懂**。
 
-📖 在线阅读：[book.huxiaohei.online](https://book.huxiaohei.online/courses/deeplearning-ai-agentic-ai/)　｜　💻 源文件：[GitHub](https://github.com/huxiaohei/ai-learning-notes/tree/main/courses/deeplearning-ai-agentic-ai)
+📖 在线阅读：[book.huxiaohei.online](https://book.huxiaohei.online/courses/deeplearning-ai-agentic-ai/)
+
+💻 源文件：[GitHub](https://github.com/huxiaohei/ai-learning-notes/tree/main/courses/deeplearning-ai-agentic-ai)
 
 ## 课程信息
 
@@ -44,7 +46,7 @@
 ## 怎么读这份笔记
 
 - **正文**是课程内容的重写，按逻辑重新组织，补全了背景和例子。
-- **「后端视角」**引用块是笔记作者补充的类比和伪代码，不是课程原话。
+- **「工程视角」**引用块是笔记作者补充的类比和伪代码，不是课程原话。
 - **「注」**引用块是勘误或补充的出处。
 - 术语不熟时查 [术语表](glossary.md)。
 

@@ -1,7 +1,7 @@
 # 站点的固定配置。nav 和 docs_dir 由 build.py 根据目录结构自动生成，不要在这里手写。
 site_name: AI 学习笔记
 site_url: https://book.huxiaohei.online/
-site_description: AI 课程中文学习笔记与学习资料，面向有后端开发经验的工程师
+site_description: AI 课程中文学习笔记与学习资料，面向有编程基础的计算机从业者
 repo_url: https://github.com/huxiaohei/ai-learning-notes
 repo_name: huxiaohei/ai-learning-notes
 edit_uri: edit/main/
