@@ -37,15 +37,20 @@
 - 课程目录：`courses/<来源>-<课程名>`，小写英文、连字符分隔
 - 模块目录：`module-1`、`module-2` ……
 - 笔记文件：`01-主题英文.md`，两位数编号，保证排序正确
-- 每个目录都有 `README.md` 作为该目录的首页
+- 每个课程目录和模块目录都有 `README.md` 作为首页
 - 图片放在对应模块的 `images/` 目录下，用相对路径引用
 
 ## GitBook 相关
 
-- 每门课的 `SUMMARY.md` 决定 GitBook 左侧目录。**没有写进 `SUMMARY.md` 的文件不会显示**。
+在线地址：<https://huxiaohei.gitbook.io/ai-learning-notes/>
+
+- 整个仓库是 GitBook 上的一个空间。根目录的 `SUMMARY.md` 决定左侧目录，每门课是其中一个 `## 分组`。**没有写进 `SUMMARY.md` 的文件不会显示**。
 - 同一个文件在 `SUMMARY.md` 里只能出现一次。
+- GitBook 页面的网址由 `SUMMARY.md` 里的分组标题和页面标题生成。改标题会让网址变化，已经发出去的链接会失效，所以标题定下后尽量不要改。
+- 笔记之间互相引用用相对路径；链接到 `CONVENTIONS.md`、`templates/` 这类不在 `SUMMARY.md` 里的文件，要用 GitHub 的完整网址，否则在 GitBook 上会失效。
 - 不要在 GitBook 网页上直接改 `README.md`，统一在仓库里改，否则容易产生同步冲突。
-- `gitbook-docs.yaml` 里每个空间的 `key` 一旦定下就不要再改，改了 GitBook 会把它当成一个新空间。要改显示名改 `title`，要改网址改 `path`。
+- `gitbook-docs.yaml` 一般不需要改。里面空间的 `key` 不要改，改了 GitBook 会把它当成一个新空间。
+- 站点用的是 GitBook 免费的 Basic 套餐，不支持分组（section），所以不要在 `gitbook-docs.yaml` 里加 `section`。
 
 ## 中文写作
 
