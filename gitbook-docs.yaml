@@ -2,9 +2,6 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: AI 学习笔记
   structure:
-    # 免费的 Basic 套餐不支持分组（section），所以整个仓库只映射成一个空间。
-    # 课程之间的分组写在根目录的 SUMMARY.md 里。
-    # key 定下后不要再改，改了 GitBook 会当成一个新空间。
     - type: space
       key: ai-learning-notes
       title: AI 学习笔记
