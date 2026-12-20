@@ -2,6 +2,12 @@
 
 一两句话说明这门课讲什么、适合谁。
 
+📖 在线阅读：[GitBook](https://huxiaohei.gitbook.io/ai-learning-notes/)　｜　💻 源文件：[GitHub](https://github.com/huxiaohei/ai-learning-notes/tree/main/courses/)
+
+<!-- 推送同步后，把上面两个链接换成这门课在 GitBook 和 GitHub 上的实际地址 -->
+
+<!-- 别忘了在根目录 SUMMARY.md 里为这门课加一个 ## 分组，登记所有页面 -->
+
 ## 课程信息
 
 | 项目 | 内容 |
