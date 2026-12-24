@@ -12,7 +12,7 @@
 
 | 课程 | 来源 | 进度 | 在线阅读 | 源文件 |
 |------|------|------|---------|--------|
-| Agentic AI | DeepLearning.AI，Andrew Ng | 模块一已完成 | [在线阅读](https://book.huxiaohei.online/courses/deeplearning-ai-agentic-ai/) | [courses/deeplearning-ai-agentic-ai](courses/deeplearning-ai-agentic-ai/README.md) |
+| Agentic AI | DeepLearning.AI，Andrew Ng | 全部 5 个模块已完成 | [在线阅读](https://book.huxiaohei.online/courses/deeplearning-ai-agentic-ai/) | [courses/deeplearning-ai-agentic-ai](courses/deeplearning-ai-agentic-ai/README.md) |
 
 ## 仓库结构
 
